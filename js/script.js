@@ -6,14 +6,14 @@
      ===================================================== */
   var CONFIG = {
     eventDate: new Date("2026-11-14T08:00:00+07:00"),
-    coupleShort: "Arya & Kirana",
-    whatsappNumber: "6281234567890",
+    coupleShort: "Ahmad & Rahmi",
+    whatsappNumber: "6282199102666",
     ics: {
-      title: "Pernikahan Arya & Kirana",
+      title: "Pernikahan Ahmad & Nur Rahmi Rahmat",
       start: "20261114T010000Z",
       end: "20261114T070000Z",
       location: "Hotel Mulia, Jakarta Selatan",
-      description: "Akad Nikah & Resepsi Pernikahan Arya & Kirana"
+      description: "Akad Nikah & Resepsi Pernikahan Ahmad Soebarkah Dewantara & Nur Rahmi Rahmat"
     }
   };
 
